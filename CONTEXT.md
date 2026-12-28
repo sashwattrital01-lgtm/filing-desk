@@ -33,7 +33,7 @@ Append exact modules and schemas, data dates, refresh commands, actual metrics, 
 
 ## Integration checks
 
-Use branch `feat/analytics`. Keep the trained demo compact, CPU only, offline, and quick. Set `[tool.uv] package = false`. If PyTorch is necessary use a CPU wheel index with uv. Test `uv run --locked python ../work/studies-1228/audit.py --core`. Default and neighboring settings must have evidence and chart points. Expose example questions and valid company ids in `extra` and document the exact schema. Document source citations, dependencies and data rights. Only use permitted evidence for distribution. Supply original code and validation. Do not edit outside this repository, build UI, edit service.py, or publish.
+Use branch `feat/analytics`. Keep the trained demo compact, CPU only, offline, and quick. Set `[tool.uv] package = false`. If PyTorch is necessary use a CPU wheel index with uv. Test `uv run --locked python verify_analysis.py --core`. Default and neighboring settings must have evidence and chart points. Expose example questions and valid company ids in `extra` and document the exact schema. Document source citations, dependencies and data rights. Only use permitted evidence for distribution. Supply original code and validation. Do not edit outside this repository, build UI, edit service.py, or publish.
 
 ## Module log
 
@@ -45,9 +45,13 @@ Add analytical handoff here.
 - `analyze` returns the contracted four metrics, reported vs prior-fiscal-year chart, flat per-year evidence rows, plain-text note, and `extra` with example questions, company choices, QA example/schema, benchmark results, and available-company count. Controls are company, measure, and years.
 - Snapshot: 21 issuer-years, FY 2018–2026 overall; AAPL FY 2018–2026, AMZN FY 2020–2025, MSFT FY 2021–2026. Five USD-million facts (revenue, operating income, net income, operating cash flow, total assets) come from each period's own 10-K when its accession-to-document mapping is available. The snapshot is `data/derived/financials.json`; large SEC JSON caches stay ignored in `data/raw/`.
 - `docs/methods.md` records source URLs, data rights, inclusion logic, math, QA schema, evaluation, limitations, and refresh commands. Use Python 3.11; set `SEC_USER_AGENT` with a descriptive project identifier and valid contact email before fresh SEC requests, then run `uv run --locked python -m engine.build --refresh`. The checked-in derived snapshot supports offline request-time operation.
-- Evaluation: 15 labeled queries; intent accuracy 100% (15/15) vs 33.3% canonical-keyword baseline (5/15), +66.67 percentage points; local evidence coverage 100% (15/15). `pytest`: 10 passed. Locked Ruff lint and format checks passed. `../work/studies-1228/audit.py --core`: PASS; default and neighboring controls returned evidence/chart points.
+- Evaluation: 15 labeled queries; intent accuracy 100% (15/15) vs 33.3% canonical-keyword baseline (5/15), +66.67 percentage points; local evidence coverage 100% (15/15). `pytest`: 10 passed. Locked Ruff lint and format checks passed. `verify_analysis.py --core`: PASS; default and neighboring controls returned evidence/chart points.
 - Limits: numeric XBRL facts only; no filing narrative retrieval or causal explanations. SEC recent submission mappings constrain as-filed history for AMZN and MSFT; uncovered years are omitted rather than cited to a later comparative filing. No UI or service implementation included.
 
 ## Service integration
 
 Verified 369da87 with the FastAPI service on 28 December 2026. The 23 Python tests passed, including evidence checks against the installed engine. The service normalizes query inputs and tags each response with an identifier derived from the inputs and the result. CSV and PDF export routes share the same identifier. Run uv run --locked python -m pytest -q to verify the integration.
+
+## Web release
+
+The React and TypeScript application lives in `web/src`. `Experience.tsx` implements the ask the annual report view. The dashboard reuses the service parameters in the URL and both downloads. The default response, alternative settings, phone widths, retry behavior and evidence table are exercised in `web/tests`. The release check passed 23 Python tests and 6 browser tests, including all 3 catalog controls. The original brief above records design intent. See [methods](docs/methods.md) for the implemented assumptions.
