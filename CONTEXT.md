@@ -47,3 +47,7 @@ Add analytical handoff here.
 - `docs/methods.md` records source URLs, data rights, inclusion logic, math, QA schema, evaluation, limitations, and refresh commands. Use Python 3.11; set `SEC_USER_AGENT` with a descriptive project identifier and valid contact email before fresh SEC requests, then run `uv run --locked python -m engine.build --refresh`. The checked-in derived snapshot supports offline request-time operation.
 - Evaluation: 15 labeled queries; intent accuracy 100% (15/15) vs 33.3% canonical-keyword baseline (5/15), +66.67 percentage points; local evidence coverage 100% (15/15). `pytest`: 10 passed. Locked Ruff lint and format checks passed. `../work/studies-1228/audit.py --core`: PASS; default and neighboring controls returned evidence/chart points.
 - Limits: numeric XBRL facts only; no filing narrative retrieval or causal explanations. SEC recent submission mappings constrain as-filed history for AMZN and MSFT; uncovered years are omitted rather than cited to a later comparative filing. No UI or service implementation included.
+
+## Service integration
+
+Verified 369da87 with the FastAPI service on 28 December 2026. The 23 Python tests passed, including evidence checks against the installed engine. The service normalizes query inputs and tags each response with an identifier derived from the inputs and the result. CSV and PDF export routes share the same identifier. Run uv run --locked python -m pytest -q to verify the integration.
