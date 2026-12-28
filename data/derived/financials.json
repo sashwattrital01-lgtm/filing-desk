@@ -1,0 +1,902 @@
+{
+  "schema_version": 1,
+  "source": "SEC EDGAR Company Facts XBRL and filing submissions",
+  "built_at": "2026-12-28T05:22:27+00:00",
+  "earliest_period": 2018,
+  "latest_period": 2026,
+  "records": [
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2018,
+      "period_end": "2018-09-29",
+      "filed": "2018-11-05",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm",
+      "values": {
+        "revenue": 265595.0,
+        "operating_income": 70898.0,
+        "net_income": 59531.0,
+        "operating_cash_flow": 77434.0,
+        "assets": 365725.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2018-11-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm",
+          "filing_fiscal_year": 2018
+        },
+        "operating_income": {
+          "filed": "2018-11-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm",
+          "filing_fiscal_year": 2018
+        },
+        "net_income": {
+          "filed": "2018-11-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm",
+          "filing_fiscal_year": 2018
+        },
+        "operating_cash_flow": {
+          "filed": "2018-11-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm",
+          "filing_fiscal_year": 2018
+        },
+        "assets": {
+          "filed": "2018-11-05",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019318000145/a10-k20189292018.htm",
+          "filing_fiscal_year": 2018
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2019,
+      "period_end": "2019-09-28",
+      "filed": "2019-10-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+      "values": {
+        "revenue": 260174.0,
+        "operating_income": 63930.0,
+        "net_income": 55256.0,
+        "operating_cash_flow": 69391.0,
+        "assets": 338516.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2019-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+          "filing_fiscal_year": 2019
+        },
+        "operating_income": {
+          "filed": "2019-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+          "filing_fiscal_year": 2019
+        },
+        "net_income": {
+          "filed": "2019-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+          "filing_fiscal_year": 2019
+        },
+        "operating_cash_flow": {
+          "filed": "2019-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+          "filing_fiscal_year": 2019
+        },
+        "assets": {
+          "filed": "2019-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019319000119/a10-k20199282019.htm",
+          "filing_fiscal_year": 2019
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2020,
+      "period_end": "2020-09-26",
+      "filed": "2020-10-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+      "values": {
+        "revenue": 274515.0,
+        "operating_income": 66288.0,
+        "net_income": 57411.0,
+        "operating_cash_flow": 80674.0,
+        "assets": 323888.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2020-10-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+          "filing_fiscal_year": 2020
+        },
+        "operating_income": {
+          "filed": "2020-10-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+          "filing_fiscal_year": 2020
+        },
+        "net_income": {
+          "filed": "2020-10-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+          "filing_fiscal_year": 2020
+        },
+        "operating_cash_flow": {
+          "filed": "2020-10-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+          "filing_fiscal_year": 2020
+        },
+        "assets": {
+          "filed": "2020-10-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019320000096/aapl-20200926.htm",
+          "filing_fiscal_year": 2020
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2021,
+      "period_end": "2021-09-25",
+      "filed": "2021-10-29",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+      "values": {
+        "revenue": 365817.0,
+        "operating_income": 108949.0,
+        "net_income": 94680.0,
+        "operating_cash_flow": 104038.0,
+        "assets": 351002.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2021-10-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+          "filing_fiscal_year": 2021
+        },
+        "operating_income": {
+          "filed": "2021-10-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+          "filing_fiscal_year": 2021
+        },
+        "net_income": {
+          "filed": "2021-10-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+          "filing_fiscal_year": 2021
+        },
+        "operating_cash_flow": {
+          "filed": "2021-10-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+          "filing_fiscal_year": 2021
+        },
+        "assets": {
+          "filed": "2021-10-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019321000105/aapl-20210925.htm",
+          "filing_fiscal_year": 2021
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2022,
+      "period_end": "2022-09-24",
+      "filed": "2022-10-28",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+      "values": {
+        "revenue": 394328.0,
+        "operating_income": 119437.0,
+        "net_income": 99803.0,
+        "operating_cash_flow": 122151.0,
+        "assets": 352755.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2022-10-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+          "filing_fiscal_year": 2022
+        },
+        "operating_income": {
+          "filed": "2022-10-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+          "filing_fiscal_year": 2022
+        },
+        "net_income": {
+          "filed": "2022-10-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+          "filing_fiscal_year": 2022
+        },
+        "operating_cash_flow": {
+          "filed": "2022-10-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+          "filing_fiscal_year": 2022
+        },
+        "assets": {
+          "filed": "2022-10-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019322000108/aapl-20220924.htm",
+          "filing_fiscal_year": 2022
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2023,
+      "period_end": "2023-09-30",
+      "filed": "2023-11-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+      "values": {
+        "revenue": 383285.0,
+        "operating_income": 114301.0,
+        "net_income": 96995.0,
+        "operating_cash_flow": 110543.0,
+        "assets": 352583.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2023-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+          "filing_fiscal_year": 2023
+        },
+        "operating_income": {
+          "filed": "2023-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+          "filing_fiscal_year": 2023
+        },
+        "net_income": {
+          "filed": "2023-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+          "filing_fiscal_year": 2023
+        },
+        "operating_cash_flow": {
+          "filed": "2023-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+          "filing_fiscal_year": 2023
+        },
+        "assets": {
+          "filed": "2023-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm",
+          "filing_fiscal_year": 2023
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2024,
+      "period_end": "2024-09-28",
+      "filed": "2024-11-01",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+      "values": {
+        "revenue": 391035.0,
+        "operating_income": 123216.0,
+        "net_income": 93736.0,
+        "operating_cash_flow": 118254.0,
+        "assets": 364980.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2024-11-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+          "filing_fiscal_year": 2024
+        },
+        "operating_income": {
+          "filed": "2024-11-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+          "filing_fiscal_year": 2024
+        },
+        "net_income": {
+          "filed": "2024-11-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+          "filing_fiscal_year": 2024
+        },
+        "operating_cash_flow": {
+          "filed": "2024-11-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+          "filing_fiscal_year": 2024
+        },
+        "assets": {
+          "filed": "2024-11-01",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019324000123/aapl-20240928.htm",
+          "filing_fiscal_year": 2024
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2025,
+      "period_end": "2025-09-27",
+      "filed": "2025-10-31",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "values": {
+        "revenue": 416161.0,
+        "operating_income": 133050.0,
+        "net_income": 112010.0,
+        "operating_cash_flow": 111482.0,
+        "assets": 359241.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2025-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+          "filing_fiscal_year": 2025
+        },
+        "operating_income": {
+          "filed": "2025-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+          "filing_fiscal_year": 2025
+        },
+        "net_income": {
+          "filed": "2025-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+          "filing_fiscal_year": 2025
+        },
+        "operating_cash_flow": {
+          "filed": "2025-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+          "filing_fiscal_year": 2025
+        },
+        "assets": {
+          "filed": "2025-10-31",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+          "filing_fiscal_year": 2025
+        }
+      }
+    },
+    {
+      "company": "AAPL",
+      "company_name": "Apple Inc.",
+      "fiscal_year": 2026,
+      "period_end": "2026-09-26",
+      "filed": "2026-11-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+      "values": {
+        "revenue": 478834.0,
+        "operating_income": 158063.0,
+        "net_income": 132175.0,
+        "operating_cash_flow": 145097.0,
+        "assets": 404548.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2026-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "filing_fiscal_year": 2026
+        },
+        "operating_income": {
+          "filed": "2026-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "filing_fiscal_year": 2026
+        },
+        "net_income": {
+          "filed": "2026-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "filing_fiscal_year": 2026
+        },
+        "operating_cash_flow": {
+          "filed": "2026-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "filing_fiscal_year": 2026
+        },
+        "assets": {
+          "filed": "2026-11-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/320193/000032019326000026/aapl-20260926.htm",
+          "filing_fiscal_year": 2026
+        }
+      }
+    },
+    {
+      "company": "AMZN",
+      "company_name": "Amazon.com, Inc.",
+      "fiscal_year": 2020,
+      "period_end": "2020-12-31",
+      "filed": "2021-02-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+      "values": {
+        "revenue": 386064.0,
+        "operating_income": 22899.0,
+        "net_income": 21331.0,
+        "operating_cash_flow": 66064.0,
+        "assets": 321195.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2021-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+          "filing_fiscal_year": 2020
+        },
+        "operating_income": {
+          "filed": "2021-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+          "filing_fiscal_year": 2020
+        },
+        "net_income": {
+          "filed": "2021-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+          "filing_fiscal_year": 2020
+        },
+        "operating_cash_flow": {
+          "filed": "2021-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+          "filing_fiscal_year": 2020
+        },
+        "assets": {
+          "filed": "2021-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872421000004/amzn-20201231.htm",
+          "filing_fiscal_year": 2020
+        }
+      }
+    },
+    {
+      "company": "AMZN",
+      "company_name": "Amazon.com, Inc.",
+      "fiscal_year": 2021,
+      "period_end": "2021-12-31",
+      "filed": "2022-02-04",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+      "values": {
+        "revenue": 469822.0,
+        "operating_income": 24879.0,
+        "net_income": 33364.0,
+        "operating_cash_flow": 46327.0,
+        "assets": 420549.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2022-02-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+          "filing_fiscal_year": 2021
+        },
+        "operating_income": {
+          "filed": "2022-02-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+          "filing_fiscal_year": 2021
+        },
+        "net_income": {
+          "filed": "2022-02-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+          "filing_fiscal_year": 2021
+        },
+        "operating_cash_flow": {
+          "filed": "2022-02-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+          "filing_fiscal_year": 2021
+        },
+        "assets": {
+          "filed": "2022-02-04",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872422000005/amzn-20211231.htm",
+          "filing_fiscal_year": 2021
+        }
+      }
+    },
+    {
+      "company": "AMZN",
+      "company_name": "Amazon.com, Inc.",
+      "fiscal_year": 2022,
+      "period_end": "2022-12-31",
+      "filed": "2023-02-03",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+      "values": {
+        "revenue": 513983.0,
+        "operating_income": 12248.0,
+        "net_income": -2722.0,
+        "operating_cash_flow": 46752.0,
+        "assets": 462675.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2023-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+          "filing_fiscal_year": 2022
+        },
+        "operating_income": {
+          "filed": "2023-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+          "filing_fiscal_year": 2022
+        },
+        "net_income": {
+          "filed": "2023-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+          "filing_fiscal_year": 2022
+        },
+        "operating_cash_flow": {
+          "filed": "2023-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+          "filing_fiscal_year": 2022
+        },
+        "assets": {
+          "filed": "2023-02-03",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872423000004/amzn-20221231.htm",
+          "filing_fiscal_year": 2022
+        }
+      }
+    },
+    {
+      "company": "AMZN",
+      "company_name": "Amazon.com, Inc.",
+      "fiscal_year": 2023,
+      "period_end": "2023-12-31",
+      "filed": "2024-02-02",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+      "values": {
+        "revenue": 574785.0,
+        "operating_income": 36852.0,
+        "net_income": 30425.0,
+        "operating_cash_flow": 84946.0,
+        "assets": 527854.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2024-02-02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+          "filing_fiscal_year": 2023
+        },
+        "operating_income": {
+          "filed": "2024-02-02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+          "filing_fiscal_year": 2023
+        },
+        "net_income": {
+          "filed": "2024-02-02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+          "filing_fiscal_year": 2023
+        },
+        "operating_cash_flow": {
+          "filed": "2024-02-02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+          "filing_fiscal_year": 2023
+        },
+        "assets": {
+          "filed": "2024-02-02",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872424000008/amzn-20231231.htm",
+          "filing_fiscal_year": 2023
+        }
+      }
+    },
+    {
+      "company": "AMZN",
+      "company_name": "Amazon.com, Inc.",
+      "fiscal_year": 2024,
+      "period_end": "2024-12-31",
+      "filed": "2025-02-07",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+      "values": {
+        "revenue": 637959.0,
+        "operating_income": 68593.0,
+        "net_income": 59248.0,
+        "operating_cash_flow": 115877.0,
+        "assets": 624894.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2025-02-07",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "filing_fiscal_year": 2024
+        },
+        "operating_income": {
+          "filed": "2025-02-07",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "filing_fiscal_year": 2024
+        },
+        "net_income": {
+          "filed": "2025-02-07",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "filing_fiscal_year": 2024
+        },
+        "operating_cash_flow": {
+          "filed": "2025-02-07",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "filing_fiscal_year": 2024
+        },
+        "assets": {
+          "filed": "2025-02-07",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872425000004/amzn-20241231.htm",
+          "filing_fiscal_year": 2024
+        }
+      }
+    },
+    {
+      "company": "AMZN",
+      "company_name": "Amazon.com, Inc.",
+      "fiscal_year": 2025,
+      "period_end": "2025-12-31",
+      "filed": "2026-02-06",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "values": {
+        "revenue": 716924.0,
+        "operating_income": 79975.0,
+        "net_income": 77670.0,
+        "operating_cash_flow": 139514.0,
+        "assets": 818042.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2026-02-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+          "filing_fiscal_year": 2025
+        },
+        "operating_income": {
+          "filed": "2026-02-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+          "filing_fiscal_year": 2025
+        },
+        "net_income": {
+          "filed": "2026-02-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+          "filing_fiscal_year": 2025
+        },
+        "operating_cash_flow": {
+          "filed": "2026-02-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+          "filing_fiscal_year": 2025
+        },
+        "assets": {
+          "filed": "2026-02-06",
+          "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+          "filing_fiscal_year": 2025
+        }
+      }
+    },
+    {
+      "company": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "fiscal_year": 2021,
+      "period_end": "2021-06-30",
+      "filed": "2021-07-29",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+      "values": {
+        "revenue": 168088.0,
+        "operating_income": 69916.0,
+        "net_income": 61271.0,
+        "operating_cash_flow": 76740.0,
+        "assets": 333779.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2021-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+          "filing_fiscal_year": 2021
+        },
+        "operating_income": {
+          "filed": "2021-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+          "filing_fiscal_year": 2021
+        },
+        "net_income": {
+          "filed": "2021-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+          "filing_fiscal_year": 2021
+        },
+        "operating_cash_flow": {
+          "filed": "2021-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+          "filing_fiscal_year": 2021
+        },
+        "assets": {
+          "filed": "2021-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459021039151/msft-10k_20210630.htm",
+          "filing_fiscal_year": 2021
+        }
+      }
+    },
+    {
+      "company": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "fiscal_year": 2022,
+      "period_end": "2022-06-30",
+      "filed": "2022-07-28",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+      "values": {
+        "revenue": 198270.0,
+        "operating_income": 83383.0,
+        "net_income": 72738.0,
+        "operating_cash_flow": 89035.0,
+        "assets": 364840.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2022-07-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+          "filing_fiscal_year": 2022
+        },
+        "operating_income": {
+          "filed": "2022-07-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+          "filing_fiscal_year": 2022
+        },
+        "net_income": {
+          "filed": "2022-07-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+          "filing_fiscal_year": 2022
+        },
+        "operating_cash_flow": {
+          "filed": "2022-07-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+          "filing_fiscal_year": 2022
+        },
+        "assets": {
+          "filed": "2022-07-28",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000156459022026876/msft-10k_20220630.htm",
+          "filing_fiscal_year": 2022
+        }
+      }
+    },
+    {
+      "company": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "fiscal_year": 2023,
+      "period_end": "2023-06-30",
+      "filed": "2023-07-27",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+      "values": {
+        "revenue": 211915.0,
+        "operating_income": 88523.0,
+        "net_income": 72361.0,
+        "operating_cash_flow": 87582.0,
+        "assets": 411976.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2023-07-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+          "filing_fiscal_year": 2023
+        },
+        "operating_income": {
+          "filed": "2023-07-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+          "filing_fiscal_year": 2023
+        },
+        "net_income": {
+          "filed": "2023-07-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+          "filing_fiscal_year": 2023
+        },
+        "operating_cash_flow": {
+          "filed": "2023-07-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+          "filing_fiscal_year": 2023
+        },
+        "assets": {
+          "filed": "2023-07-27",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017023035122/msft-20230630.htm",
+          "filing_fiscal_year": 2023
+        }
+      }
+    },
+    {
+      "company": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "fiscal_year": 2024,
+      "period_end": "2024-06-30",
+      "filed": "2024-07-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+      "values": {
+        "revenue": 245122.0,
+        "operating_income": 109433.0,
+        "net_income": 88136.0,
+        "operating_cash_flow": 118548.0,
+        "assets": 512163.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2024-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+          "filing_fiscal_year": 2024
+        },
+        "operating_income": {
+          "filed": "2024-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+          "filing_fiscal_year": 2024
+        },
+        "net_income": {
+          "filed": "2024-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+          "filing_fiscal_year": 2024
+        },
+        "operating_cash_flow": {
+          "filed": "2024-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+          "filing_fiscal_year": 2024
+        },
+        "assets": {
+          "filed": "2024-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017024087843/msft-20240630.htm",
+          "filing_fiscal_year": 2024
+        }
+      }
+    },
+    {
+      "company": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "fiscal_year": 2025,
+      "period_end": "2025-06-30",
+      "filed": "2025-07-30",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+      "values": {
+        "revenue": 281724.0,
+        "operating_income": 128528.0,
+        "net_income": 101832.0,
+        "operating_cash_flow": 136162.0,
+        "assets": 619003.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2025-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+          "filing_fiscal_year": 2025
+        },
+        "operating_income": {
+          "filed": "2025-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+          "filing_fiscal_year": 2025
+        },
+        "net_income": {
+          "filed": "2025-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+          "filing_fiscal_year": 2025
+        },
+        "operating_cash_flow": {
+          "filed": "2025-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+          "filing_fiscal_year": 2025
+        },
+        "assets": {
+          "filed": "2025-07-30",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm",
+          "filing_fiscal_year": 2025
+        }
+      }
+    },
+    {
+      "company": "MSFT",
+      "company_name": "Microsoft Corporation",
+      "fiscal_year": 2026,
+      "period_end": "2026-06-30",
+      "filed": "2026-07-29",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "values": {
+        "revenue": 331839.0,
+        "operating_income": 155237.0,
+        "net_income": 133749.0,
+        "operating_cash_flow": 182935.0,
+        "assets": 758376.0
+      },
+      "evidence": {
+        "revenue": {
+          "filed": "2026-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+          "filing_fiscal_year": 2026
+        },
+        "operating_income": {
+          "filed": "2026-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+          "filing_fiscal_year": 2026
+        },
+        "net_income": {
+          "filed": "2026-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+          "filing_fiscal_year": 2026
+        },
+        "operating_cash_flow": {
+          "filed": "2026-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+          "filing_fiscal_year": 2026
+        },
+        "assets": {
+          "filed": "2026-07-29",
+          "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+          "filing_fiscal_year": 2026
+        }
+      }
+    }
+  ],
+  "evaluation": {
+    "benchmark": "15 manually labeled financial questions; company/time held fixed",
+    "query_count": 15,
+    "baseline": "canonical financial metric phrase matching",
+    "baseline_intent_accuracy": 0.3333,
+    "assistant": "phrase retrieval with financial synonyms and exact intent selection",
+    "assistant_intent_accuracy": 1.0,
+    "accuracy_gain_percentage_points": 66.67,
+    "question_evidence_coverage": 1.0,
+    "limitation": "This small authored benchmark measures metric identification and fact availability, not open-ended narrative understanding or causal reasoning."
+  }
+}

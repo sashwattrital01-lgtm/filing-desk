@@ -38,3 +38,12 @@ Use branch `feat/analytics`. Keep the trained demo compact, CPU only, offline, a
 ## Module log
 
 Add analytical handoff here.
+
+### Copilot — 2026-12-28
+
+- Implemented `engine/` with `catalog()`, `analyze(params)`, SEC ingestion, deterministic financial phrase retrieval, metric evaluation, and `custom_routes(app)`. `custom_routes` attaches `POST /api/v1/ask`, accepting `{"question": "...", "company": "AAPL|MSFT|AMZN"}` and returning `{"answer": string, "sources": list, "abstained": bool}`; invalid companies/questions return HTTP 422. Sources include issuer, filing date/form, fiscal period, Item 8 statement, measure, value/unit, and the linked SEC 10-K.
+- `analyze` returns the contracted four metrics, reported vs prior-fiscal-year chart, flat per-year evidence rows, plain-text note, and `extra` with example questions, company choices, QA example/schema, benchmark results, and available-company count. Controls are company, measure, and years.
+- Snapshot: 21 issuer-years, FY 2018–2026 overall; AAPL FY 2018–2026, AMZN FY 2020–2025, MSFT FY 2021–2026. Five USD-million facts (revenue, operating income, net income, operating cash flow, total assets) come from each period's own 10-K when its accession-to-document mapping is available. The snapshot is `data/derived/financials.json`; large SEC JSON caches stay ignored in `data/raw/`.
+- `docs/methods.md` records source URLs, data rights, inclusion logic, math, QA schema, evaluation, limitations, and refresh commands. Use Python 3.11; set `SEC_USER_AGENT` with a descriptive project identifier and valid contact email before fresh SEC requests, then run `uv run --locked python -m engine.build --refresh`. The checked-in derived snapshot supports offline request-time operation.
+- Evaluation: 15 labeled queries; intent accuracy 100% (15/15) vs 33.3% canonical-keyword baseline (5/15), +66.67 percentage points; local evidence coverage 100% (15/15). `pytest`: 10 passed. Locked Ruff lint and format checks passed. `../work/studies-1228/audit.py --core`: PASS; default and neighboring controls returned evidence/chart points.
+- Limits: numeric XBRL facts only; no filing narrative retrieval or causal explanations. SEC recent submission mappings constrain as-filed history for AMZN and MSFT; uncovered years are omitted rather than cited to a later comparative filing. No UI or service implementation included.
