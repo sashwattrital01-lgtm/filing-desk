@@ -53,11 +53,9 @@ The assistant maps common phrases to five reported measures and computes year-ov
 
 [Methods and provenance](docs/methods.md) describe the inputs, split, model assumptions, validation and limitations. To rebuild the evidence, read the source requirements first and then run `uv run --locked python -m engine.build`. A refresh may require network access and can change the reported results. Keep source licenses and attribution with any derivatives.
 
+### What to try
+
 Ask about an annual result, inspect the cited filing and try an unsupported question.
-
-For Apple, reported revenue in the default filing rose by $62,673 million to $478,834 million. The local lookup recognized the intended measures on 15 of 15 labeled prompts, versus 5 for literal phrase matching. The test set is small.
-
-The assistant maps common phrases to five reported measures and computes year-over-year changes using the original 10-K dates. Unsupported requests are declined. See the [SEC EDGAR APIs](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) and open the linked filing to check a number.
 
 ## How the pieces connect
 
